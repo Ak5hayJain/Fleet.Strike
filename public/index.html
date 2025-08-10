@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BattleFleet: Online</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo.jpg">
+</head>
+<body>
+  <h1>FLEET STRIKE ONLINE</h1>
+
+  <div class="game-container">
+    <div class="board-wrapper">
+      <h2>Your Board</h2>
+      <div id="player-board" class="board"></div>
+    </div>
+
+    <div class="board-wrapper">
+      <h2>Opponent Board</h2>
+      <div id="opponent-board" class="board"></div>
+    </div>
+  </div>
+  <div class="ship-setup">
+  <p>Select a ship and click on your board to place it:</p>
+
+  <select id="ship-select">
+    <option value="carrier">Carrier (5)</option>
+    <option value="battleship">Battleship (4)</option>
+    <option value="cruiser">Cruiser (3)</option>
+    <option value="submarine">Submarine (3)</option>
+    <option value="destroyer">Destroyer (2)</option>
+  </select>
+
+  <button id="rotate-btn">Rotate: Horizontal</button>
+  </div>
+  <div id="message" class="message">Waiting for another player to join...</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
